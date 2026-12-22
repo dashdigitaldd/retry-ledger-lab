@@ -59,7 +59,7 @@ def report(records):
 
 def records():
     return json.loads(
-        Path(__file__).with_name("results.json").read_text(encoding="utf8")
+        Path(__file__).parent.joinpath("tests", "fixtures", "results.json").read_text(encoding="utf8")
     )
 
 

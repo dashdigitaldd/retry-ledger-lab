@@ -31,7 +31,7 @@ The benchmark measures how access to evidence changes a decision. Many cases del
 
 ## How to audit a result
 
-Open [results.json](results.json) and pick a plan. Compare its ordered actions with the local receipts and provider events from `python3 -I -B demo.py eval-01`, substituting the case ID. Run [replay.py](replay.py) to recompute both scores. The replay rejects missing and duplicate assignments.
+Open [results.json](tests/fixtures/results.json) and pick a plan. Compare its ordered actions with the local receipts and provider events from `python3 -I -B demo.py eval-01`, substituting the case ID. Run [replay.py](replay.py) to recompute both scores. The replay rejects missing and duplicate assignments.
 
 The answer key specifies one action for each underlying state. A separate policy uses only the observations available in its condition. The grader records consequences such as a duplicate, an invalid write or a missed valid retry. These are labels for simulated actions. The exercise never submits a payment or contacts a provider.
 
