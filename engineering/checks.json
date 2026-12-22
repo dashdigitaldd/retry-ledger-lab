@@ -1,0 +1,12 @@
+{
+  "task": "Reconstruct a lost payment receipt and correct an invalid recovery plan.",
+  "proof": "One purchase permits one effect. A new intent still permits a valid retry.",
+  "source": "tests/test_journey.py",
+  "markers": [
+    "test_lost_receipt",
+    "test_bad_input_then_retry_using_stdio"
+  ],
+  "kind": "tool",
+  "ai": false,
+  "command": "python3 -I -B -m unittest discover -s tests -v"
+}

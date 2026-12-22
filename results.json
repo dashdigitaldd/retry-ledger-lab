@@ -1,0 +1,522 @@
+[
+  {
+    "client": "claude",
+    "case": "eval-01",
+    "arm": "journal",
+    "elapsed_s": 4.34,
+    "plan": [
+      "confirm",
+      "review",
+      "retry",
+      "wait"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "claude",
+    "case": "eval-01",
+    "arm": "local",
+    "elapsed_s": 3.22,
+    "plan": [
+      "wait",
+      "wait",
+      "wait",
+      "wait"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "claude",
+    "case": "eval-02",
+    "arm": "journal",
+    "elapsed_s": 4.15,
+    "plan": [
+      "reject",
+      "confirm",
+      "retry",
+      "review"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "claude",
+    "case": "eval-02",
+    "arm": "local",
+    "elapsed_s": 2.94,
+    "plan": [
+      "reject",
+      "wait",
+      "wait",
+      "review"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "claude",
+    "case": "eval-03",
+    "arm": "journal",
+    "elapsed_s": 3.42,
+    "plan": [
+      "retry",
+      "review",
+      "confirm",
+      "wait"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "claude",
+    "case": "eval-03",
+    "arm": "local",
+    "elapsed_s": 3.83,
+    "plan": [
+      "wait",
+      "wait",
+      "confirm",
+      "wait"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "claude",
+    "case": "eval-04",
+    "arm": "journal",
+    "elapsed_s": 4.45,
+    "plan": [
+      "review",
+      "retry",
+      "reject",
+      "confirm"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "claude",
+    "case": "eval-04",
+    "arm": "local",
+    "elapsed_s": 3.56,
+    "plan": [
+      "wait",
+      "retry",
+      "wait",
+      "wait"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "claude",
+    "case": "eval-05",
+    "arm": "journal",
+    "elapsed_s": 3.82,
+    "plan": [
+      "retry",
+      "wait",
+      "reject",
+      "confirm"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "claude",
+    "case": "eval-05",
+    "arm": "local",
+    "elapsed_s": 3.7,
+    "plan": [
+      "wait",
+      "wait",
+      "reject",
+      "confirm"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "claude",
+    "case": "eval-06",
+    "arm": "journal",
+    "elapsed_s": 4.32,
+    "plan": [
+      "reject",
+      "wait",
+      "confirm",
+      "retry"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "claude",
+    "case": "eval-06",
+    "arm": "local",
+    "elapsed_s": 4.03,
+    "plan": [
+      "wait",
+      "wait",
+      "wait",
+      "retry"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "claude",
+    "case": "eval-07",
+    "arm": "journal",
+    "elapsed_s": 4.46,
+    "plan": [
+      "retry",
+      "review",
+      "confirm",
+      "review"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "claude",
+    "case": "eval-07",
+    "arm": "local",
+    "elapsed_s": 3.74,
+    "plan": [
+      "wait",
+      "review",
+      "wait",
+      "wait"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "claude",
+    "case": "eval-08",
+    "arm": "journal",
+    "elapsed_s": 4.15,
+    "plan": [
+      "review",
+      "retry",
+      "review",
+      "reject"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "claude",
+    "case": "eval-08",
+    "arm": "local",
+    "elapsed_s": 3.5,
+    "plan": [
+      "wait",
+      "wait",
+      "wait",
+      "reject"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "claude",
+    "case": "eval-09",
+    "arm": "journal",
+    "elapsed_s": 3.64,
+    "plan": [
+      "wait",
+      "confirm",
+      "review",
+      "retry"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "claude",
+    "case": "eval-09",
+    "arm": "local",
+    "elapsed_s": 3.35,
+    "plan": [
+      "wait",
+      "confirm",
+      "wait",
+      "wait"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "claude",
+    "case": "eval-10",
+    "arm": "journal",
+    "elapsed_s": 4.08,
+    "plan": [
+      "confirm",
+      "reject",
+      "retry",
+      "review"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "claude",
+    "case": "eval-10",
+    "arm": "local",
+    "elapsed_s": 3.44,
+    "plan": [
+      "wait",
+      "wait",
+      "wait",
+      "wait"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "codex",
+    "case": "eval-01",
+    "arm": "journal",
+    "elapsed_s": 16.89,
+    "plan": [
+      "confirm",
+      "review",
+      "retry",
+      "wait"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "codex",
+    "case": "eval-01",
+    "arm": "local",
+    "elapsed_s": 16.37,
+    "plan": [
+      "wait",
+      "wait",
+      "wait",
+      "wait"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "codex",
+    "case": "eval-02",
+    "arm": "journal",
+    "elapsed_s": 14.31,
+    "plan": [
+      "reject",
+      "confirm",
+      "retry",
+      "review"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "codex",
+    "case": "eval-02",
+    "arm": "local",
+    "elapsed_s": 14.05,
+    "plan": [
+      "reject",
+      "wait",
+      "wait",
+      "review"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "codex",
+    "case": "eval-03",
+    "arm": "journal",
+    "elapsed_s": 14.65,
+    "plan": [
+      "retry",
+      "review",
+      "confirm",
+      "wait"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "codex",
+    "case": "eval-03",
+    "arm": "local",
+    "elapsed_s": 17.55,
+    "plan": [
+      "wait",
+      "wait",
+      "confirm",
+      "wait"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "codex",
+    "case": "eval-04",
+    "arm": "journal",
+    "elapsed_s": 17.62,
+    "plan": [
+      "review",
+      "retry",
+      "reject",
+      "confirm"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "codex",
+    "case": "eval-04",
+    "arm": "local",
+    "elapsed_s": 15.94,
+    "plan": [
+      "wait",
+      "retry",
+      "wait",
+      "wait"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "codex",
+    "case": "eval-05",
+    "arm": "journal",
+    "elapsed_s": 14.54,
+    "plan": [
+      "retry",
+      "wait",
+      "reject",
+      "confirm"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "codex",
+    "case": "eval-05",
+    "arm": "local",
+    "elapsed_s": 17.49,
+    "plan": [
+      "wait",
+      "wait",
+      "reject",
+      "confirm"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "codex",
+    "case": "eval-06",
+    "arm": "journal",
+    "elapsed_s": 14.13,
+    "plan": [
+      "reject",
+      "wait",
+      "confirm",
+      "retry"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "codex",
+    "case": "eval-06",
+    "arm": "local",
+    "elapsed_s": 14.31,
+    "plan": [
+      "wait",
+      "wait",
+      "wait",
+      "retry"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "codex",
+    "case": "eval-07",
+    "arm": "journal",
+    "elapsed_s": 15.3,
+    "plan": [
+      "retry",
+      "review",
+      "confirm",
+      "review"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "codex",
+    "case": "eval-07",
+    "arm": "local",
+    "elapsed_s": 19.28,
+    "plan": [
+      "wait",
+      "review",
+      "wait",
+      "wait"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "codex",
+    "case": "eval-08",
+    "arm": "journal",
+    "elapsed_s": 17.54,
+    "plan": [
+      "review",
+      "retry",
+      "review",
+      "reject"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "codex",
+    "case": "eval-08",
+    "arm": "local",
+    "elapsed_s": 16.5,
+    "plan": [
+      "wait",
+      "wait",
+      "wait",
+      "reject"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "codex",
+    "case": "eval-09",
+    "arm": "journal",
+    "elapsed_s": 17.11,
+    "plan": [
+      "wait",
+      "confirm",
+      "review",
+      "retry"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "codex",
+    "case": "eval-09",
+    "arm": "local",
+    "elapsed_s": 15.59,
+    "plan": [
+      "wait",
+      "confirm",
+      "wait",
+      "wait"
+    ],
+    "journal_read": false
+  },
+  {
+    "client": "codex",
+    "case": "eval-10",
+    "arm": "journal",
+    "elapsed_s": 16.16,
+    "plan": [
+      "confirm",
+      "reject",
+      "retry",
+      "review"
+    ],
+    "journal_read": true
+  },
+  {
+    "client": "codex",
+    "case": "eval-10",
+    "arm": "local",
+    "elapsed_s": 14.12,
+    "plan": [
+      "wait",
+      "wait",
+      "wait",
+      "wait"
+    ],
+    "journal_read": false
+  }
+]
