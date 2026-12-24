@@ -42,7 +42,13 @@ class DraftRace(unittest.TestCase):
         final.clear()
         self.assertFalse(race.grade(case, (before, final, effects, recovery))["passed"])
 
+    def test_skip_the_edit_in_both_snapshots(self):
+        case = race.Case(race.ORIGIN, "accepted", "same", 1)
+        before, final, effects, recovery = race.run(case, "versioned")
+        del before[race.ORIGIN]
+        del final[race.ORIGIN]
+        self.assertFalse(race.grade(case, (before, final, effects, recovery))["passed"])
+
     def test_unknown_policy(self):
         with self.assertRaises(ValueError):
             race.run(next(race.cases()), "unknown")
-

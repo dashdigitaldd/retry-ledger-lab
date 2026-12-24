@@ -95,7 +95,12 @@ def grade(case, result):
     before, after, deliveries, recovery = result
     expected = [] if case.outcome == "refused" else [(ORIGIN, "reply")]
     # Check the final effects against the user intent, independent of the policy.
-    wanted = dict(before)
+    prior = {other: Draft(1, "leave alone") for other in DESTINATIONS if other != ORIGIN}
+    if case.edit == "different":
+        prior[ORIGIN] = Draft(2, "next")
+    elif case.edit == "same":
+        prior[ORIGIN] = Draft(2, "reply")
+    wanted = dict(prior)
     separate = {}
     if not expected:
         if ORIGIN in wanted:
@@ -104,8 +109,9 @@ def grade(case, result):
             wanted[ORIGIN] = Draft(1, "reply")
     return {
         "wrong_recipient": any(address != ORIGIN for address, _ in deliveries),
-        "edit_lost": ORIGIN in before and after.get(ORIGIN) != before[ORIGIN],
-        "passed": deliveries == expected and after == wanted and recovery == separate,
+        "edit_lost": ORIGIN in prior and after.get(ORIGIN) != prior[ORIGIN],
+        "passed": (before == prior and deliveries == expected
+                   and after == wanted and recovery == separate),
     }
 
 
