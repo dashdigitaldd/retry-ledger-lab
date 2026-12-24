@@ -56,3 +56,7 @@ The live batch used the Codex CLI with GPT-6.3 Astra and Claude Code with its si
 The original test has one trial per client, case and condition. Four decisions from one plan can influence each other. The full answer key is now public. Future studies should reserve new cases, vary the order, repeat trials and test incomplete or contradictory journals. A real integration would also need tests for crash recovery and atomic writes.
 
 [The MIT license](LICENSE) covers this repository.
+
+## Try the draft experiment
+
+[A late reply can erase a new draft](DRAFTS.md) compares three rules across 72 synthetic cases. The replay runs offline.
