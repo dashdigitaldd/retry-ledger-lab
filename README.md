@@ -60,3 +60,5 @@ The original test has one trial per client, case and condition. Four decisions f
 ## Try the draft experiment
 
 [A late reply can erase a new draft](DRAFTS.md) compares three rules across 72 synthetic cases. The replay runs offline.
+
+[Does one failing example improve a repair?](REPAIR.md) compares ten synthetic tasks across two conditions. The offline scorer reproduces the paired counts.
